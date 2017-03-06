@@ -1,5 +1,5 @@
-Sources
-***
-[MVP](https://antonioleiva.com/mvp-android/)
+<p align="center">
+<a href="https://antonioleiva.com/mvp-android/">MVP</a>
 |
-[Android Clean Architecture](https://fernandocejas.com/2014/09/03/architecting-android-the-clean-way/)
+<a href="https://fernandocejas.com/2014/09/03/architecting-android-the-clean-way/">Android Clean Architecture</a>
+</p>
