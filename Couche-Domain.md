@@ -2,4 +2,6 @@ Les règles d'entreprise ici: toute la logique se produit dans cette couche. En 
 
 Cette couche est un module Java pur sans dépendances androïd. Tous les composants externes utilisent des interfaces lors de la connexion aux objets métier.
 
-![Domain Layer](https://fernandocejas.com/assets/migrated/clean_architecture_domain.png)
+<p align="center">
+<img  src="https://fernandocejas.com/assets/migrated/clean_architecture_domain.png" alt="MVP Schema"/>
+</p>
