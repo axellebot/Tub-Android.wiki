@@ -13,13 +13,13 @@ MVP rend les vues indépendantes de notre source de données. Nous divisons l'ap
 
 ***
 
-# The Model
+# Le Model
 Dans une application avec une bonne architecture en couches, ce modèle ne serait que la passerelle vers la couche de domaine ou la logique métier. Si nous utilisions l'architecture propre d'Uncle Bob, le modèle serait probablement un interactor qui implémente un cas d'utilisation. Mais c'est un autre sujet que j'aimerais aborder dans les prochains articles. Pour l'instant, il suffit de le voir comme le fournisseur des données que nous voulons afficher dans la vue.
 
-# The View
+# La Vue
 La Vue, généralement mise en œuvre par une activité (il peut s'agir d'un fragment, d'une vue ... en fonction de la structure de l'application) contiendra une référence au présentateur. Présentateur sera idéalement fourni par un injecteur de dépendance comme Dagger, mais au cas où vous n'utilisez pas quelque chose comme cela, il sera responsable de la création de l'objet présentateur. La seule chose que la vue fera est d'appeler une méthode du présentateur chaque fois qu'il ya une action d'interface (un clic de bouton par exemple).
 
-# The Presenter
+# Le Presenteur
 Le Présenteur est responsable d'agir comme "middle man" entre la vue et le modèle. Il récupère les données du modèle et les retourne formaté à la vue. Mais contrairement au MVC typique, il décide également ce qui se passe lorsque vous interagissez avec la vue.
 
 ***
