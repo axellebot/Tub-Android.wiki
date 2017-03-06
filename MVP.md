@@ -1,4 +1,4 @@
-MVP pour Android: comment organizer la couche de presentation
+# MVP pour Android: comment organiser la couche de presentation
 
 Le modèle MVP (Model View Presenter) est un dérivé du MVC (Model View Controller) bien connu, qui pendant un certain temps gagne de l'importance dans le développement d'applications Android. Il y a de plus en plus de gens qui en parlent, mais très peu d'informations fiables et structurées.
 
