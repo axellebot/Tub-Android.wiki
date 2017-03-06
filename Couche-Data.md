@@ -4,4 +4,6 @@ Par exemple, lorsque vous obtenez une entité par id, la source de données du c
 
 L'idée derrière tout cela est que l'origine des données est transparente pour le client, qui ne se soucie pas si les données proviennent de la mémoire, disque ou le cloud, la seule vérité est que les données arrivent et seront obtenues.
 
-https://fernandocejas.com/assets/migrated/clean_architecture_data.png
+<p align="center">
+<img  src="https://fernandocejas.com/assets/migrated/clean_architecture_data.png"/>
+</p>
