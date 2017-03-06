@@ -10,7 +10,7 @@ L'idée est simple: l'architecture propre représente un groupe de pratiques qui
 * Independent de tout organisme externe
 
 <p align="center">
-<img  src="https://fernandocejas.com/assets/migrated/clean_architecture_android.png" alt="Clean Architecture"/>
+<img  src="https://fernandocejas.com/assets/migrated/clean_architecture1.png" alt="Clean Architecture"/>
 </p>
 
 Approche architecture reactive
