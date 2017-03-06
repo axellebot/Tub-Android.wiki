@@ -1,6 +1,6 @@
 #Sommaire
 1. [Introduction](./Introduction)
-2. Clean Architecture (./Clean-Architecture)
+2. [Clean Architecture] (./Clean-Architecture)
  1. MVP
  2. Use Cases
  3. Repositories
