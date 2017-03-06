@@ -7,4 +7,4 @@
 3. Librairies
  1. RxJava
  2. Butter Knife
- 3. 
+ 3. GreenDAO
