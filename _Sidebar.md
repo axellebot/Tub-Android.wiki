@@ -1,10 +1,9 @@
 #Sommaire
 1. [Introduction](./Introduction)
 2. [Clean Architecture] (./Clean-Architecture)
- 1. [MVP] (./MVP)
- 2. [Use Cases] (./Use-Cases)
- 3. Repositories
- 4. DataStores
+ 1. [Couche Data] (./Couche-Data)
+ 2. [Couche Domain](./Couche-Domain)
+ 3. [Couche Presentation](./Couche-Presentation)
 3. Librairies
  1. RxJava
  2. Butter Knife
