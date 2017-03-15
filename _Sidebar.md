@@ -1,11 +1,11 @@
 #Sommaire
 1. [Accueil](./Home)
 2. [MVP](./MVP)
-3. [Clean Architecture] (./Clean-Architecture)
+3. [Clean Architecture](./Clean-Architecture)
  1. [Android Architecture](./Android-Architecture)
  2. [Couche Presentation](./Couche-Presentation)
  3. [Couche Domain](./Couche-Domain)
- 4. [Couche Data] (./Couche-Data)
+ 4. [Couche Data](./Couche-Data)
 4. [Librairies](./Librairies)
  1. [RxJava](./Librairies#rxjava)
  2. [Butter Knife](./Librairies#butter-knife)
