@@ -22,3 +22,5 @@
    * [RxJava](./Librairies#rxjava)
    * [Butter Knife](./Librairies#butter-knife)
    * [GreenDAO](./Librairies#greendao)
+   * [Retrofit](./Librairies#retrofit)
+   * [Gson](./Librairies#gson)
