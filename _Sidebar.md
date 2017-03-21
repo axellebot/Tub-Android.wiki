@@ -6,7 +6,7 @@
    2. [Couche Presentation](./Couche-Présentation)
    3. [Couche Domaine](./Couche-Domaine)
    4. [Couche Donnée](./Couche-Donnée)
-      * [Dépots](./Couche-Donnée#dépots)
+      * [Dépots](./Couche-Donnée#dépôts)
 4. [Injection de Dépendance](./Injection-de-Dépendance)
    * [Pourquoi ?](./Injection-de-Dépendance#pourquoi-linjection-de-dependance-)
    * [JSR-330](./Injection-de-Dépendance#quest-ce-que-jsr-330)
