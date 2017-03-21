@@ -1,5 +1,5 @@
 ## RxJava
-> RxJava est une implémentation Java de Reactive Extensions: une bibliothèque pour composer des programmes asynchrones et basés sur des événements en utilisant des séquences observables.
+> RxJava est une implémentation Java de [Reactive Extensions:](http://reactivex.io/): une bibliothèque pour composer des programmes asynchrones et basés sur des événements en utilisant des séquences observables.
 Il étend le modèle d'observateur pour prendre en charge des séquences de données / événements et ajoute des opérateurs qui vous permettent de composer des séquences de façon déclarative tout en abstraction des préoccupations concernant des thèmes comme le bas-niveau threading, la synchronisation, la sécurité des threads et les structures de données concurrentes.
 
 [Source](https://github.com/ReactiveX/RxJava)
