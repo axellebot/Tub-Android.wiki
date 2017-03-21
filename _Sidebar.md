@@ -15,8 +15,9 @@
    * [Détails](./Injection-de-Dépendance#détails)
 5. [Outils](./Outils)
    * [Mapper](./Outils#mapper)
-   * [PostExecutionThread](./Outils#PostExecutionThread)
+   * [PostExecutionThread](./Outils#postexecutionthread)
    * [JobExectuor](./Outils#job-executor)
+   * [Navigator](./Outils#navigator
 6. [Librairies](./Librairies)
    * [RxJava](./Librairies#rxjava)
    * [Butter Knife](./Librairies#butter-knife)
