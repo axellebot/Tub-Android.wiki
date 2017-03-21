@@ -1,0 +1,10 @@
+# Pourquoi l'injection de dependance ?
+La première chose (et même la plus importante) que nous devrions savoir à ce sujet est qu'elle existe depuis longtemps et utilise le principe de l'Inversion du Contrôle, qui stipule que le flux de votre application dépend du graphe d'objet qui est construit au cours du programme Exécution, et un tel écoulement dynamique est rendu possible par des interactions d'objet étant définies par des abstractions. Cette liaison d'exécution est obtenue par des mécanismes tels que l'injection de dépendance ou un localisateur de service.
+
+Dit que nous pouvons arriver à la conclusion que l'injection de dépendance nous apporte des avantages importants:
+
+* Puisque les dépendances peuvent être injectées et configurées extérieurement, nous pouvons réutiliser ces composants.
+* En injectant des abstractions en tant que collaborateurs, nous pouvons simplement changer l'implémentation de n'importe quel objet sans avoir à faire beaucoup de changements dans notre codebase, puisque cette instanciation d'objet réside dans un endroit isolé et découplé.
+* Les dépendances peuvent être injectées dans un composant: il est possible d'injecter des implémentations simulées de ces dépendances ce qui rend le test plus facile.
+
+Une chose que nous allons voir est que nous pouvons gérer la portée de nos instances créées, ce qui est quelque chose de vraiment cool et de mon point de vue, tout objet ou collaborateur dans votre application ne devrait pas savoir quoi que ce soit sur la création des instances et le cycle de vie et cela devrait être gérés par notre framework d'injection de dépendances.
