@@ -9,3 +9,8 @@ L'idée derrière tout cela est que l'origine des données est transparente pour
 <img  src="https://fernandocejas.com/assets/migrated/clean_architecture_data.png"/>
 </p>
 _Le Schéma ci-dessus prend pour exemple une entité "User"_
+
+# Dépôts
+<p align="center">
+<img  src="http://i.imgur.com/91AjI69.png" alt="Repositories"/>
+</p>
