@@ -24,3 +24,15 @@ Ses fondamentaux sont:
 * Graphes d'objets multiples: une collection de modules qui implémentent une portée.
 
 Dagger 1 utilise le temps de compilation pour calculer les liaisons mais utilise également la réflexion et, bien qu'il ne soit pas utilisé pour instancier les objets, il est utilisé pour la composition du graphe. Tout ce processus se produit au moment de l'exécution, où Dagger tente de comprendre comment tout s'accorde, il y a donc un prix à payer: l'inefficacité parfois et les difficultés lors du débogage.
+
+# Dagger 2
+
+Dagger 2 est un fork de Dagger 1 sous le développement lourd de Google, actuellement la version 2.0. Il a été inspiré par le projet AutoValue (https://github.com/google/auto, utile si vous êtes fatigué d'écrire des méthodes égales et hashcode partout). Dès le début, l'idée de base derrière Dagger 2, était de rendre les problèmes solvable en utilisant la génération de code, le code écrit à la main, comme si nous écrivons tout le code qui crée et fournit nos dépendances nous-mêmes.
+
+Si nous comparons cette version avec son prédécesseur, les deux sont assez similaires dans de nombreux aspects, mais il ya aussi des différences importantes qui méritent d'être mentionnés:
+
+* Pas de réflexion du tout: validation de graphes, configurations et préconditions au moment de la compilation.
+* Débogage facile et entièrement traçable: pile d'appels entièrement concrète pour la fourniture et la création.
+* Plus de performance: selon google ils ont gagné 13% de la performance du processeur.
+* Obscurcissement du code: il utilise la méthode d'expédition, comme le code écrit à la main.
+Bien sûr, toutes ces fonctionnalités cool viennent avec un prix, ce qui le rend moins flexible: par exemple, il n'ya pas de dynamisme en raison de l'absence de réflexion.
