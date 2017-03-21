@@ -24,3 +24,4 @@
    * [GreenDAO](./Librairies#greendao)
    * [Retrofit](./Librairies#retrofit)
    * [Gson](./Librairies#gson)
+   * [LeakCanary](./Librairies#leakcanary)
