@@ -11,3 +11,16 @@ Une chose que nous allons voir est que nous pouvons gérer la portée de nos ins
 
 # Qu'est-ce que JSR-330?
 Basiquement l'injection de dépendance pour Java définit un ensemble standard d'annotations (et une interface) pour une utilisation sur les classes injectables afin de maximiser la réutilisabilité, la testabilité et la maintenabilité du code java. Les deux Dagger 1 et 2 (également Guice) sont basés sur cette norme qui apporte la cohérence et une façon standard de faire l'injection de dépendance.
+
+# Dagger 1
+
+Je serai très rapide ici parce que cette version est hors de l'objet de cet article. Quoi qu'il en soit, Dagger 1 a beaucoup à offrir et je dirais que de nos jours est l'injecteur de dépendance le plus populaire utilisé sur Android. Il a été créé par Square inspiré de Guice.
+
+Ses fondamentaux sont:
+
+* Points d'injection multiples: dépendances, en cours d'injection.
+* Fixations multiples: dépendances fournies.
+* Plusieurs modules: une collection de liaisons qui implémentent une fonctionnalité.
+* Graphes d'objets multiples: une collection de modules qui implémentent une portée.
+
+Dagger 1 utilise le temps de compilation pour calculer les liaisons mais utilise également la réflexion et, bien qu'il ne soit pas utilisé pour instancier les objets, il est utilisé pour la composition du graphe. Tout ce processus se produit au moment de l'exécution, où Dagger tente de comprendre comment tout s'accorde, il y a donc un prix à payer: l'inefficacité parfois et les difficultés lors du débogage.
