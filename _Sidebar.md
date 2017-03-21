@@ -17,7 +17,7 @@
    * [Mapper](./Outils#mapper)
    * [PostExecutionThread](./Outils#postexecutionthread)
    * [JobExectuor](./Outils#job-executor)
-   * [Navigator](./Outils#navigator
+   * [Navigator](./Outils#navigator)
 6. [Librairies](./Librairies)
    * [RxJava](./Librairies#rxjava)
    * [Butter Knife](./Librairies#butter-knife)
