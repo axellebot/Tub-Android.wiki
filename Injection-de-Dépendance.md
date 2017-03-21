@@ -36,3 +36,18 @@ Si nous comparons cette version avec son prédécesseur, les deux sont assez sim
 * Plus de performance: selon google ils ont gagné 13% de la performance du processeur.
 * Obscurcissement du code: il utilise la méthode d'expédition, comme le code écrit à la main.
 Bien sûr, toutes ces fonctionnalités cool viennent avec un prix, ce qui le rend moins flexible: par exemple, il n'ya pas de dynamisme en raison de l'absence de réflexion.
+
+# Détails
+Pour comprendre Dagger 2 il est important (et probablement un peu dur au début) de connaître les fondements de l'injection de dépendance et les concepts de chacun de ces types :
+
+* **@Inject**: Fondamentalement avec cette annotation nous demandons des dépendances. En d'autres termes, vous l'utilisez pour dire à Dagger que la classe annotée ou le champ veut participer à l'injection de dépendance. Ainsi, Dagger construira des instances de ces classes annotées et satisfera leurs dépendances.
+
+* **@Module**: Les modules sont des classes dont les méthodes fournissent des dépendances, donc nous définissons une classe et l'annotons avec @Module, ainsi, Dagger saura où trouver les dépendances afin de les satisfaire lors de la construction d'instances de classe. Une caractéristique importante des modules est qu'ils ont été conçus pour être partitionnés et composés ensemble (par exemple, nous verrons que dans nos applications, nous pouvons avoir plusieurs modules composés).
+
+* **@Provide**: Dans les modules internes, nous définissons des méthodes contenant cette annotation qui indique à Dagger comment nous voulons construire et fournir ces dépendances mentionnées.
+
+* **@Component**: Les composants sont essentiellement des injecteurs, disons un pont entre @Inject et @Module, dont sa principale responsabilité est de mettre les deux ensemble. Ils vous donnent juste des exemples de tous les types que vous avez définis, par exemple, nous devons annoter une interface avec @Component et énumérer tous les @Modules qui composeront ce composant, et si l'un d'entre eux est manquant, nous obtenons des erreurs à la compilation. Tous les composants sont conscients de la portée des dépendances qu'elle fournit via ses modules.
+
+* **@Scope**: Les scopes sont très utiles et Dagger 2 a un moyen plus concret de faire le cadre à travers des annotations personnalisées. Nous verrons un exemple plus loin, mais c'est une fonctionnalité très puissante car, comme indiqué précédemment, il n'est pas nécessaire que chaque objet sache comment gérer ses propres instances. Un exemple de cadre serait une classe avec une annotation personnalisée @PerActivity, donc cet objet vivra tant que notre Activité est en vie. En d'autres termes, nous pouvons définir la granularité de nos cadres (@PerFragment, @PerUser, etc.).
+
+* **@Qualifier**: Nous utilisons cette annotation lorsque le type de classe est insuffisant pour identifier une dépendance. Par exemple dans le cas d'Android, plusieurs fois nous avons besoin de différents types de contexte, donc nous pouvons définir une annotation de qualificatif "@ForApplication" et "@ForActivity", donc lors de l'injection d'un contexte nous pouvons utiliser ces qualificatifs pour dire à Dagger quel type de Contexte que nous voulons être fournis.
