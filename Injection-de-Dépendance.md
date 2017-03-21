@@ -8,3 +8,6 @@ Dit que nous pouvons arriver à la conclusion que l'injection de dépendance nou
 * Les dépendances peuvent être injectées dans un composant: il est possible d'injecter des implémentations simulées de ces dépendances ce qui rend le test plus facile.
 
 Une chose que nous allons voir est que nous pouvons gérer la portée de nos instances créées, ce qui est quelque chose de vraiment cool et de mon point de vue, tout objet ou collaborateur dans votre application ne devrait pas savoir quoi que ce soit sur la création des instances et le cycle de vie et cela devrait être gérés par notre framework d'injection de dépendances.
+
+# Qu'est-ce que JSR-330?
+Basiquement l'injection de dépendance pour Java définit un ensemble standard d'annotations (et une interface) pour une utilisation sur les classes injectables afin de maximiser la réutilisabilité, la testabilité et la maintenabilité du code java. Les deux Dagger 1 et 2 (également Guice) sont basés sur cette norme qui apporte la cohérence et une façon standard de faire l'injection de dépendance.
