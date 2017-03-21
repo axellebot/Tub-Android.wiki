@@ -27,3 +27,8 @@ Il étend le modèle d'observateur pour prendre en charge des séquences de donn
 >Gson est une bibliothèque Java qui peut être utilisée pour convertir des objets Java en leur représentation JSON. Il peut également être utilisé pour convertir une chaîne JSON en un objet Java équivalent. Gson peut travailler avec des objets Java quelconques, y compris des objets préexistants dont vous n'avez pas le code source.
 
 [Source](https://github.com/google/gson)
+
+## LeakCanary
+>Une bibliothèque de détection de fuite mémoire pour Android et Java.
+
+[Source](https://github.com/square/leakcanary)
