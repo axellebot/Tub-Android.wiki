@@ -9,6 +9,14 @@ L'idée est simple: la **Clean Architecture** représente un groupe de pratiques
 * **Indépendant de la base de données.**
 * **Independent de tout organisme externe.**
 
+Certains des avantages sont:
+* Trouver et réparer les bugs plus rapidement et plus facilement.
+* Extraire la logique métier des contrôleurs de vue en interacteurs.
+* Extraire la logique de présentation, des contrôleurs de vue, en des présentateurs.
+* Modifier les comportements existants en toute confiance avec des tests unitaires rapides et maintenables.
+* Écrivez des méthodes plus courtes avec une seule responsabilité.
+* Découpler les dépendances de classe avec les limites clairement établies.
+
 <p align="center">
 <img  src="https://fernandocejas.com/assets/migrated/clean_architecture1.png" alt="Clean Architecture"/>
 </p>
@@ -21,8 +29,6 @@ Voici un vocabulaire pertinent pour vous familiariser et mieux comprendre cette 
 * **Cas d'utilisation** (Use Cases): Ces cas d'utilisation orchestrent le flux de données vers et à partir des entités. Sont également appelés Interactors.
 * **Adaptateurs d'interface** (Interface Adapters): Cet ensemble d'adaptateurs convertit les données du format le plus pratique pour les cas d'utilisation et les entités. Présentateurs et contrôleurs appartiennent ici.
 * **Cadres et Pilotes** (Frameworks and Drivers) : C'est là que vont tous les détails: interface utilisateur, outils, framework, etc.
-
-Pour une explication meilleure et plus étendue, consultez cet article ou cette vidéo.
 
 Approche architecture reactive
 -----------------
